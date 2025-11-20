@@ -1,0 +1,39 @@
+﻿body {
+    margin: 0;
+    background-color: #161c2d;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+main {
+    background-color: rgba(0,0, 0,0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 40vw;
+    height: 60vh;
+    align-items: center;
+    font-size: 30px;
+    color: whitesmoke;
+    border-radius: 10px 10px;
+    justify-content: space-around;
+}
+
+
+#btnSend, #btnSwitch {
+    align-self: center;
+    width: 50%;
+    border-radius: 5px, 5px;
+}
+
+#txtUser, #txtPassword {
+}

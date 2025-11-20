@@ -1,0 +1,148 @@
+﻿
+create database Teste
+go
+use Teste
+go
+create table contatos
+(
+	id int primary key identity,
+	nome varchar(80),
+	fone varchar(20)
+)
+insert into contatos values('ETESP','111')
+insert into contatos values('Aluno2','222')
+insert into contatos values('Aluno3','333')
+
+select * from contatos
+
+CREATE PROC usp_login
+@nome varchar(80), @fone varchar(20)
+AS if(SELECT count(*) from contatos where nome = @nome AND fone = @fone) != 0 
+		BEGIN
+				PRINT @nome
+		SELECT * from contatos where nome = @nome AND fone = @fone
+		END
+	ELSE
+		SELECT 'Login inválido' as msg
+
+
+
+CREATE PROC rubens @pos int
+AS if(@pos) != 0 
+		BEGIN
+			SELECT 'Valor diferente de zero' as msg
+		END
+	ELSE
+		SELECT 'Valor igual de zero' as msg
+
+
+
+CREATE PROC usp_insert
+	@nome VARCHAR(80), @fone VARCHAR(20)
+AS 
+	INSERT INTO contatos (nome, fone) VALUES (@nome, @fone)
+	SELECT * FROM contatos WHERE nome = @nome AND fone = @fone
+
+
+
+--select * from contatos
+--exec usp_login 'Aluno2','222'
+--exec usp_insert 'Novo4','444'
+--exec rubens 10
+
+
+        <!--
+        <div id="ResenhasCatalogo">
+            <asp:Repeater ID="repeaterResenha" runat="server">
+                <ItemTemplate>
+                    <h2><%# Eval("NomeMusica") %></h2>
+                    <p><strong>Autor:</strong><%# Eval("Autor") %></p>
+                    <p><strong>Data:</strong><%# Eval("DataPublicacao", "{0:dd/MM/yyyy") %></p>
+                    <p><%# Eval("Resenha") %></p>
+                </ItemTemplate>
+            </asp:Repeater>
+        </div>
+        -->
+
+
+
+
+
+
+
+USE MASTER 
+GO
+IF EXISTS(SELECT name FROM SYSDATABASES WHERE name = 'PrjMusicReview')
+	DROP DATABASE PrjMusicReview
+go
+CREATE DATABASE PrjMusicReview
+go
+
+USE PrjMusicReview
+go
+set dateformat DMY
+go
+CREATE TABLE tblMusica(
+	id_musica int primary key not null,
+	nome_musica varchar(25),
+	artista varchar(20),
+)
+CREATE INDEX XtblMusica on tblMusica(id_musica)
+go 
+CREATE TABLE tblUsuario(
+	id_usuario int primary key not null,
+	nome_usuario varchar(10),
+	senha_usuario varchar(15)
+)
+CREATE INDEX XtblUsuario on tblUsuario(id_usuario)
+go 
+CREATE TABLE tblResenha(
+	id_resenha int primary key not null,
+	descricao varchar(80),
+	id_usuario int,
+	id_musica int,
+
+	FOREIGN KEY (id_musica) REFERENCES tblMusica(id_musica),
+	FOREIGN KEY (id_usuario) REFERENCES tblUsuario(id_usuario)
+)
+
+
+select * from tblResenha
+
+
+CREATE INDEX XtblResenha on tblResenha(id_resenha)
+
+Insert into tblMusica values
+(1, 'Hypotheticals', 'Fran Vasilic')
+
+
+
+/*
+	id_musica int primary key not null,
+	nome_musica varchar(25),
+	artista varchar(20),
+	img_musica varbinary(max),
+	trecho varbinary(max)
+*/
+
+
+
+
+
+/*
+create table contatos
+(
+	id int primary key identity,
+	nome varchar(80),
+	fone varchar(20)
+)
+insert into contatos values('ETESP','111')
+insert into contatos values('Aluno2','222')
+insert into contatos values('Aluno3','333')
+
+select * from contatos
+*/
+]
+
+
+

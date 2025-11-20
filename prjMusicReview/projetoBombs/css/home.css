@@ -1,0 +1,46 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    overflow-x:hidden;
+}
+#container{
+    width: 100vw;
+    height: auto;
+}
+#caixaTitulo {
+    height: 100vw;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.7em;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: bold;
+    color: #675cb0;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#linha {
+    width: 100vw;
+    height: 5px;
+    background-color: #675cb0;
+    margin-bottom: 50px;
+}
+#containerMusicas {
+    width: 100vw;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+#caixaMusicas {
+    width: 80%;
+    background-color: rgba(0, 0, 0, 0.1);
+    display:flex;
+    padding: 50px;
+    align-content:flex-start
+}
+#info{
+    margin: 20px;
+}

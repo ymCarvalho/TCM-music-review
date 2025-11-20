@@ -1,0 +1,152 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|c:\\users\\duday\\desktop\\prjmusicreview\\projetobombs\\projetobombs\\classeconexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|solutionrelative:projetobombs\\classeconexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetobombs\\perfil.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|solutionrelative:projetobombs\\perfil.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|c:\\users\\duday\\desktop\\prjmusicreview\\projetobombs\\projetobombs\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|solutionrelative:projetobombs\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|c:\\users\\duday\\desktop\\prjmusicreview\\projetobombs\\projetobombs\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|solutionrelative:projetobombs\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetobombs\\cadastro.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|solutionrelative:projetobombs\\cadastro.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetobombs\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|solutionrelative:projetobombs\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetobombs\\cadastro.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|solutionrelative:projetobombs\\cadastro.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetobombs\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D961D349-EB40-498F-97E1-AB9DBE762BCB}|projetoBombs\\projetoBombs.csproj|solutionrelative:projetobombs\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClasseConexao.cs",
+              "DocumentMoniker": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\ClasseConexao.cs",
+              "RelativeDocumentMoniker": "projetoBombs\\ClasseConexao.cs",
+              "ToolTip": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\ClasseConexao.cs*",
+              "RelativeToolTip": "projetoBombs\\ClasseConexao.cs*",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwCwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-17T00:35:08.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "home.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\home.aspx.cs",
+              "RelativeDocumentMoniker": "projetoBombs\\home.aspx.cs",
+              "ToolTip": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\home.aspx.cs",
+              "RelativeToolTip": "projetoBombs\\home.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-17T00:35:12.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Perfil.aspx",
+              "DocumentMoniker": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\Perfil.aspx",
+              "RelativeDocumentMoniker": "projetoBombs\\Perfil.aspx",
+              "ToolTip": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\Perfil.aspx",
+              "RelativeToolTip": "projetoBombs\\Perfil.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-17T00:00:37.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "home.aspx",
+              "DocumentMoniker": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\home.aspx",
+              "RelativeDocumentMoniker": "projetoBombs\\home.aspx",
+              "ToolTip": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\home.aspx",
+              "RelativeToolTip": "projetoBombs\\home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-16T23:48:33.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cadastro.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\Cadastro.aspx.cs",
+              "RelativeDocumentMoniker": "projetoBombs\\Cadastro.aspx.cs",
+              "ToolTip": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\Cadastro.aspx.cs",
+              "RelativeToolTip": "projetoBombs\\Cadastro.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-16T23:43:50.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "projetoBombs\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\Login.aspx.cs",
+              "RelativeToolTip": "projetoBombs\\Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-16T23:43:43.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\Login.aspx",
+              "RelativeDocumentMoniker": "projetoBombs\\Login.aspx",
+              "ToolTip": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\Login.aspx",
+              "RelativeToolTip": "projetoBombs\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-16T23:40:21.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cadastro.aspx",
+              "DocumentMoniker": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\Cadastro.aspx",
+              "RelativeDocumentMoniker": "projetoBombs\\Cadastro.aspx",
+              "ToolTip": "C:\\Users\\duday\\Desktop\\prjMusicReview\\projetoBombs\\projetoBombs\\Cadastro.aspx",
+              "RelativeToolTip": "projetoBombs\\Cadastro.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-16T23:24:32.287Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\projetoBombs.dll.config
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\projetoBombs.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\projetoBombs.pdb
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\csc.exe
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\csc.exe.config
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\csc.rsp
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\csi.exe
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\csi.rsp
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\System.AppContext.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\vbc.exe
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\vbc.exe.config
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\vbc.rsp
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csprojAssemblyReference.cache
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CoreCompileInputs.cache
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CopyComplete
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\obj\Debug\projetoBombs.dll
+C:\Users\Lab ETESP\source\repos\projetoBombs\projetoBombs\obj\Debug\projetoBombs.pdb
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.dll.config
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.pdb
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.exe
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.exe.config
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.rsp
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csi.exe
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csi.rsp
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.AppContext.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Collections.Immutable.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Reflection.Metadata.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.exe
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.exe.config
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.rsp
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe.config
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csprojAssemblyReference.cache
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CoreCompileInputs.cache
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CopyComplete
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.dll
+E:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.pdb
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.dll.config
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.pdb
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.exe
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.exe.config
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.rsp
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csi.exe
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csi.rsp
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.AppContext.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Collections.Immutable.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Diagnostics.StackTrace.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.Primitives.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Reflection.Metadata.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.exe
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.exe.config
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.rsp
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe.config
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csprojAssemblyReference.cache
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CoreCompileInputs.cache
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CopyComplete
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.dll
+F:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.pdb
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\projetoBombs.dll.config
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\projetoBombs.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\projetoBombs.pdb
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\csc.exe
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\csc.exe.config
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\csc.rsp
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\csi.exe
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\csi.rsp
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\System.AppContext.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\vbc.exe
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\vbc.exe.config
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\vbc.rsp
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csprojAssemblyReference.cache
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CoreCompileInputs.cache
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CopyComplete
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\obj\Debug\projetoBombs.dll
+C:\Users\Lab_ETESP\Desktop\projetoBombs\projetoBombs\obj\Debug\projetoBombs.pdb
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.dll.config
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.pdb
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.exe
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.exe.config
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.rsp
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csi.exe
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csi.rsp
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.AppContext.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.exe
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.exe.config
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.rsp
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csprojAssemblyReference.cache
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CoreCompileInputs.cache
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CopyComplete
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.dll
+C:\Users\Lab_ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.pdb
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.dll.config
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.pdb
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.exe
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.exe.config
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.rsp
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csi.exe
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csi.rsp
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.AppContext.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.exe
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.exe.config
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.rsp
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csprojAssemblyReference.cache
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CoreCompileInputs.cache
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CopyComplete
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.dll
+C:\Users\Lab ETESP\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.pdb
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.dll.config
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.pdb
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.exe
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.exe.config
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.rsp
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csi.exe
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csi.rsp
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.AppContext.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Collections.Immutable.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Reflection.Metadata.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.exe
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.exe.config
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.rsp
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe.config
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.AssemblyReference.cache
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CoreCompileInputs.cache
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoB.8291F86A.Up2Date
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.dll
+D:\02Ano\BD\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.pdb
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.dll.config
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\projetoBombs.pdb
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.exe
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.exe.config
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csc.rsp
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csi.exe
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\csi.rsp
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.AppContext.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.exe
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.exe.config
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\vbc.rsp
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.AssemblyReference.cache
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.csproj.CoreCompileInputs.cache
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoB.8291F86A.Up2Date
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.dll
+C:\Users\duday\Desktop\prjMusicReview\projetoBombs\projetoBombs\obj\Debug\projetoBombs.pdb

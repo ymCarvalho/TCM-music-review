@@ -1,0 +1,83 @@
+﻿.poppins {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+body {
+    background-color: #161c2d;
+    color: whitesmoke;
+}
+header {
+    background-color: black;
+    height: 70px;
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    align-items:center;
+    align-content:center;
+    justify-content: space-around;
+}
+.lblHeader {
+    color: #4d629d;
+    text-decoration: none;
+    font-size: 1.7em;
+    font-family: poppins;
+}
+#container {
+    height: 50vh;
+    width: 90%;
+    background-color: rgba(0, 0, 0, 0.1);
+    margin:auto;
+    border-radius: 5px;
+}
+#perfil {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+    font-size: 1.7em;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: bold;
+}
+#infoPerfil {
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    width: 20%;
+}
+
+#infoPerfil Image {
+    height:100%;
+    width:100%;
+}
+#imgPerfil{
+    height: 100px;
+    border-radius: 5px;
+}
+
+#infoResenha {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+}
+
+#CurtidaResenha{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+#ResenhasCatalogo {
+    
+}

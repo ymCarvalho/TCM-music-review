@@ -1,0 +1,33 @@
+﻿.poppins {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #161c2d;
+    color: whitesmoke;
+}
+
+header {
+    background-color: black;
+    height: 70px;
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    align-content: center;
+    justify-content: space-around;
+}
+
+.lblHeader {
+    color: #4d629d;
+    text-decoration: none;
+    font-size: 1.7em;
+    font-family: poppins;
+}
